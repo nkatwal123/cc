@@ -1,0 +1,67 @@
+
+1. link: https://www.youtube.com/watch?v=dm8ruAggRkY
+ 
+python.org.....python 3.11 download 
+install the python first...custum install ( path c:\program files\python311)
+and updte it and test the python version  ( python --version ; Python 3.11.1....its itstalled)
+also
+
+
+2. cloud.google.com/appengine/docs
+
+	install cli sdk 
+
+
+
+	A.	create 2 files in a desktop
+
+	print 'Content-Type:text/plain';
+	print '';
+	print 'Hai welcome to my Lab';
+
+	save as index.py
+
+
+
+
+	b.	runtime: python27
+	api_version: 1
+
+	threadsafe: false
+
+	handlers:
+	- url: /.*
+  	script: index.py
+
+
+	save as app.yaml
+
+
+3.	Open google cloud SDK shell
+
+	C:\Users\Jeet\AppData\Local\Google\Cloud SDK>google-cloud-sdk\bin\dev_appserver.py "C:\Users\Jeet\Desktop\ES"
+
+
+
+INFO     2023-01-17 20:49:46,200 devappserver2.py:317] Skipping SDK update check.
+WARNING  2023-01-17 20:49:46,706 simple_search_stub.py:1196] Could not read search indexes from c:\users\jeet\appdata\local\temp\appengine.None\search_indexes
+INFO     2023-01-17 20:49:46,710 <string>:384] Starting API server at: http://localhost:55462
+INFO     2023-01-17 20:49:46,714 dispatcher.py:280] Starting module "default" running at: http://localhost:8080
+INFO     2023-01-17 20:49:46,717 admin_server.py:70] Starting admin server at: http://localhost:8000
+INFO     2023-01-17 20:49:49,763 instance.py:294] Instance PID: 9696
+INFO     2023-01-17 20:54:44,477 module.py:886] default: "GET / HTTP/1.1" 200 22
+INFO     2023-01-17 20:54:44,542 module.py:886] default: "GET /favicon.ico HTTP/1.1" 200 22
+INFO     2023-01-17 20:54:46,220 instance.py:294] Instance PID: 8596
+INFO     2023-01-17 21:04:13,844 shutdown.py:50] Shutting down.
+INFO     2023-01-17 21:04:13,844 stub_util.py:360] Applying all pending transactions and saving the datastore
+INFO     2023-01-17 21:04:13,844 stub_util.py:363] Saving search indexes
+
+
+4. open browser and type 
+	 http://localhost:8080 output as  
+		Hai welcome to my Lab
+
+
+	
+
+
